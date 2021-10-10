@@ -1,9 +1,7 @@
-Warning: This seems to work fine for OSX but IntelliJ seems to have problems on Linux.
-
 ## Clone the repository
 
 ```bash
-git clone https://github.com/jsettlers/settlers-remake.git # clone the repository
+git clone https://github.com/paulwedeck/settlers-remake.git # clone the repository
 cd settlers-remake                                         # change into the settlers remake folder
 ```
 
@@ -73,11 +71,11 @@ In `Gradle Project Data to Import` dialog click `OK`
 * Create a run configuration.
 * To prevent a NoClassDefFoundError and to run the latest code changes, edit the run configuration.
 * add a "Before launch" step by clicking the + button
-![](https://raw.githubusercontent.com/jsettlers/settlers-remake/master/docs/eclipse-setup/07_ideaRunConfiguration.png)
+![](https://raw.githubusercontent.com/paulwedeck/settlers-remake/master/docs/eclipse-setup/07_ideaRunConfiguration.png)
 * Select "Run Gradle task"
-![](https://raw.githubusercontent.com/jsettlers/settlers-remake/master/docs/eclipse-setup/08_ideaRunConfiguration.png)
+![](https://raw.githubusercontent.com/paulwedeck/settlers-remake/master/docs/eclipse-setup/08_ideaRunConfiguration.png)
 * Choose the root "settlers-remake" Gradle project
-![](https://raw.githubusercontent.com/jsettlers/settlers-remake/master/docs/eclipse-setup/09_ideaRunConfiguration.png)
+![](https://raw.githubusercontent.com/paulwedeck/settlers-remake/master/docs/eclipse-setup/09_ideaRunConfiguration.png)
 * Type in the "compileJava" task (If you like to run a test, type in "compileTestJava"
-![](https://raw.githubusercontent.com/jsettlers/settlers-remake/master/docs/eclipse-setup/10_ideaRunConfiguration.png)
+![](https://raw.githubusercontent.com/paulwedeck/settlers-remake/master/docs/eclipse-setup/10_ideaRunConfiguration.png)
 * Now you can remove the default "Make" step in "Before launch" to reduce the compile time
