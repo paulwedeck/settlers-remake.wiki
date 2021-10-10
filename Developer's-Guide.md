@@ -90,7 +90,7 @@ The JSettlers code is divided into multiple projects. In the following, there ma
 ##### jsettlers.graphics
 This is the main graphics project. It contains everything needed to draw the in game map.
 
-##### jsettlers.graphics.androidui
+##### jsettlers.graphics.android
 This is the GUI overlay used on Android.
 
 ##### jsettlers.graphics.swing
@@ -101,9 +101,6 @@ This project contains the base graphics abstraction interface. Contains all code
 
 ##### go.graphics.android
 The Android graphics implementation.
-
-##### go.graphics.nativegl
-_Experimental_: A native OpenGL implementation for Linux. No external libraries are needed here. Still needs some work (e.g. has no text support so far). Target is to bypass the overhead of JOGL and remove the need for external libraries.
 
 ##### go.graphics.swing
 The default Linux/Windows drawing library. It uses Swing to create a GL drawing window.
@@ -128,7 +125,7 @@ The Linux/Windows/Mac launch code using a Swing UI.
 A standalone map creator app that lets you design your own maps.
 
 ##### jsettlers.tests
-In this project all test cases are collected. These are not included in a build of the game. Unit tests are run by Travis automatically. It also contains many helper classes that are no unit tests but contain main methods for manual debugging / testing. 
+In this project some files for testing are collected. These are not included in a build of the game. Unit tests are run by Github Actions automatically.
 
 ##### jsettlers.buildingcreator
 A building editor. We use this to help implement new buildings. It presents a UI to specify blocked and protected tiles of a building as well as the stacks of required material. This code is not included in a build.
