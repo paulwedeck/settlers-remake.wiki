@@ -1,7 +1,7 @@
 On this page, we want to document some important implementation concepts relevant to the game development. Please keep in mind that this is by far not a complete list but rather should grow over time.
 
 # Building Files
-For JSettlers, building configurations are defined in xml files in [jsettlers.common/src/main/resources/jsettlers/common/buildings](https://github.com/jsettlers/settlers-remake/tree/master/jsettlers.common/src/main/resources/jsettlers/common/buildings). The files define:
+For JSettlers, building configurations are defined in xml files in [jsettlers.common/src/main/resources/jsettlers/common/buildings](https://github.com/paulwedeck/settlers-remake/tree/master/jsettlers.common/src/main/resources/jsettlers/common/buildings). The files define:
 * blocked and protected positions
 * location and type of the building flag
 * location of the construction posts (buildmarks)
