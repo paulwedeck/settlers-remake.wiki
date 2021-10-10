@@ -43,25 +43,3 @@ You should follow our guide to set up code formatting.
 ### Limitations / Problems
 
 While many of our projects are compatible to Java 1.7 (thanks to Android) the tests all allow for Java 1.8 to be used. IntelliJ does not support different source compatibilities for tests and java files. Simply ignore the compatibility errors for now.
-
-# Eclipse
-
-Download the latest eclipse for Java release.
-
-Start eclipse. You can chose any workspace you want but I suggest you use the root directory of our git.
-
-We recommend installing a GIT-Plugin, Checkstyle and Findbugs.
-
-Go to `File`->`Import...`. Select `Gradle Project`.
-
-Click `Next` until you are asked for the `Project root directory`. Enter the git root there.
-
-Click `Next`. If JDK 1.8 is not your default JDK, you can set the `Java home directory`.
-
-You can now `Finish` the import.
-
-### Known problems
-
-The source version is not imported correctly by eclipse. Buildship (the Eclipse Gradle plugin) does not support this.
-
-We do not support compiling Android using eclipse, but feel free to try ;-).
