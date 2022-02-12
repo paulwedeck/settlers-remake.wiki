@@ -10,7 +10,8 @@ Usually building workers can just be implemented via SimpleBuildingWorkerMovable
 5. You must also explicitly assign a set of images to every animation that you are using in the behaviour tree.
 WALKING and NO_ACTION should always be assigned and usually also BEND_DOWN and RAISE_UP.
 This is done via movables.txt if the animations are in the same location for every civilisation or the movable is unique to one civilisation.
-If the movable is present in every civilisation its animations should be assigned in their respective movables-<civilisation>.txt file,
+If the movable is present in every civilisation its animations should be assigned in their respective movables-<civilisation>.txt file.
+The MovableModelWindow and DatFileViewer are tools to assist you in choosing the correct animation.
 6. Also consider adding your movable to:
    - EOriginalMapSettlersType
    - ToolSidebar
