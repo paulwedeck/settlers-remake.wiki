@@ -17,6 +17,5 @@ If the movable is present in every civilisation its animations should be assigne
    - SettlersStatisticsPanel.calculateGenericWorkersCount()
    - **TODO** add more references
 
-## Creating a behaviour tree
-
+## Rendering
 If you need custom rendering for your movable you should create a new subclass of IGraphicsMovable for your movable type. Rendering is done in MapObjectDrawer.draw(IGraphicsMovable) and usually also MapObjectDrawer.drawMovableAt(). Please be aware that requiring an existing type of map objects to implement a specific interface can lead to **many side effects** that would justify a wiki entry of its own.
