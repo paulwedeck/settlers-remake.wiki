@@ -25,21 +25,23 @@ Run on your Android device:
 
 ### Build the release
 ```
-./gradlew :assembleDist
+./gradlew release
 ```
-You will find the zip files in /build/distributions
+
+If you just intent to build the release version of the desktop client run:
+```
+./gradlew releaseJSettlers
+```
+
+You will find the zip files in release/
 
 The maps in the `maps/release` directory are packed into the release ZIP and the Android APK package.
 
 # Using IntelliJ / Android studio
 You should first follow the above steps until you can run the application.
 
-You need to download [IntelliJ IDEA](https://www.jetbrains.com/idea/) or [Android Studio 2.0](http://developer.android.com/sdk/index.html).
+You need to download [IntelliJ IDEA](https://www.jetbrains.com/idea/) or [Android Studio](http://developer.android.com/sdk/index.html).
 
 Start it. When prompted about the project directory, point it to where you cloned our repository to.
 
 You should follow our guide to set up code formatting.
-
-### Limitations / Problems
-
-While many of our projects are compatible to Java 1.7 (thanks to Android) the tests all allow for Java 1.8 to be used. IntelliJ does not support different source compatibilities for tests and java files. Simply ignore the compatibility errors for now.
